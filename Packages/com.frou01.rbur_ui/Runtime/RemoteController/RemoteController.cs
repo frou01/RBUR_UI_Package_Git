@@ -47,6 +47,7 @@ namespace frou01.RBUR_UI
             Train[] trains = trainManager ? trainManager.Trains : null;
             if (trains != null && 0 <= targetID && targetID < trains.Length && trains[targetID])
             {
+                Debug.Log("[RemoteController] Target ID changed to " + targetID);
                 targetTrain = trains[targetID];
                 targetForce = targetTrain.GetComponent<ConstantForce>();
                 targetBody = targetTrain.GetComponent<Rigidbody>();
