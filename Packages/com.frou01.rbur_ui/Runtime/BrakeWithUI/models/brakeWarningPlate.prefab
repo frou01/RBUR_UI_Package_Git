@@ -98,7 +98,7 @@ SphereCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 16776191
   m_LayerOverridePriority: 0
   m_IsTrigger: 1
   m_ProvidesContacts: 0
@@ -353,7 +353,7 @@ MonoBehaviour:
     SerializationNodes: []
   _udonSharpBackingUdonBehaviour: {fileID: 1838808793714993380}
   isLocal: 0
-  randomSyncMaxInterval: 3600
+  randomSyncMaxInterval: 72000
   ID: 0
   Tags_ExcludeExceptMode: 0
   ExceptCatcherTags: []
